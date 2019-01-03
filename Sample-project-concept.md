@@ -1,4 +1,4 @@
-1st iteration: Debugging the legacy program
+1st iteration: [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/1st-iteration:-Debugging-the-legacy-program)
 
 2nd iteration: Refactorization of the legacy program
 
