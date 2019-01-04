@@ -20,7 +20,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 1. **Constants versus Enums (J3)**
 
-    * Use *Player* *enum*s for the players' values, and for no player's value. 
+    * Use *Player* *enum* for the players' values, and for no player's value. 
     * *Player.O* for 'O' and 0; *Player.X* for 'X' and 1; *Player.NONE* for '_' and -1.
     <!--- * Update the initialization of the game, use *enum*s.--->
     <!--- * Update the prints of the game state, use *enum*s.--->
