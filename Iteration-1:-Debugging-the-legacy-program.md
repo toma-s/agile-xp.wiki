@@ -18,11 +18,11 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
     
     * Original code:
 
-        Function *isValid* returns *true* if the tile isn't empty. The function should return _false_ in that case.
+        Function *isValidMove* returns *true* if the tile isn't empty. The function should return _false_ in that case.
 
     * Solution example:
 
-        Function *isValid* returns *false* if the tile isn't empty 
+        Function *isValidMove* returns *false* if the tile isn't empty 
 
 1. **Move out of the board**
 
@@ -32,11 +32,11 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function isValid() doesn't check if the move is within the board bounds before searching the tiles to flip.
+        Function isValidMove() doesn't check if the move is within the board bounds before searching the tiles to flip.
 
     * Solution example:
 
-        Function isValid() checks if the move is within the board bounds before the search of tiles to flip.
+        Function isValidMove() checks if the move is within the board bounds before the search of tiles to flip.
 
 1. **Double flip doesn't work properly**
 
@@ -46,14 +46,14 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function isValid() looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
+        Function isValidMove() looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
 
         The function returns *true* after the search in all the directions.
 
         Example for the right direction:
 
         ```java
-        private boolean isValid(int r, int c, boolean flip) {
+        private boolean isValidMove(int r, int c, boolean flip) {
           int opposite = -1;
           if (onTurn == 1) opposite = 0;
           else if (onTurn == 0) opposite = 1;
@@ -81,14 +81,14 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Solution example:
     
-        Function isValid() will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
+        Function isValidMove() will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
 
         The function will return the value of *valid* after the search in all the directions.
 
         Example for the right direction:
 
         ```java
-        private boolean isValid(int r, int c, boolean flip) {
+        private boolean isValidMove(int r, int c, boolean flip) {
           int opposite = -1;
           if (onTurn == 1) opposite = 0;
           else if (onTurn == 0) opposite = 1;
