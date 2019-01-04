@@ -8,9 +8,9 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 * [Hidden tests for the original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiLegacyTest.java)
 
-* [Refactored legacy code]()
+* [Refactored legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiRefactored.java)
 
-* [Hidden tests for the refactored legacy code]()
+* [Hidden tests for the refactored legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiRefactoredTest.java)
 
 ### Exercises
 
