@@ -22,7 +22,7 @@ The aim is to add some features to the code.
 
     * move() function would get conventional input like (Alpha.A, 8).
 
-2. Show the possible moves
+2. **Show the possible moves**
 
     * Change function areValidMoves() so it would find tiles, which can be moved on, and rename it to getPossibleMoves().
     * The funtion areValidMoves() would call the getPossibleMoves() function and return a boolean.
