@@ -44,7 +44,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
     * Return early, so the indent level won't be great, and functions will be more readable.
     * The function check() should return false right after the check if the tile is within the board boundaries and if the tile is empty.
-    * The function getPossibleMoves() should *continue* on not empty tile.
+    * The function areValidMoves() should *continue* on not empty tile.
 
 1. **Small! Do One Thing (Ch. 3)**
 
