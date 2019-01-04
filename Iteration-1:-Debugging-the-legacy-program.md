@@ -18,7 +18,7 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
     
     * Original code:
 
-        Function *isValidMove* returns *true* if the tile isn't empty. The function should return _false_ in that case.
+        Function *isValidMove* returns *true* if the tile, which was moved on, isn't empty. The function should return _false_ in that case.
 
     * Solution example:
 
