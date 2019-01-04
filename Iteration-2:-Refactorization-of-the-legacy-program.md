@@ -75,7 +75,8 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
     * Remove commented out lines of code.
 
 1. Follow Code Conventions (??)
-*  Loops which iterate over collections or arrays, can be replaced with the foreach iteration syntax (available in Java 5 and newer)
+
+    *  Loops which iterate over collections or arrays, can be replaced with the foreach iteration syntax (available in Java 5 and newer)
 
 1. **Dead Code (G9)**
 
