@@ -4,11 +4,11 @@
 
 The word on the project would be done iteratively. Each iteration would have exercises, which would lead through the work on the project.
 
-**The 1st iteration:** [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/1st-iteration:-Debugging-the-legacy-program)
+**The 1st iteration:** [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
 
 **The 2nd iteration:** [Refactorization of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Refactorization-of-the-legacy-program)
 
-**The 3rd iteration:** [Adding a new feature to the (refactorized legacy) program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Adding-a-new-feature-to-the-(refactorized-legacy)-program)
+**The 3rd iteration:** [Adding a new feature to the (refactorized legacy) program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Adding-new-features-to-the-program)
 
 
 ## The game rules
