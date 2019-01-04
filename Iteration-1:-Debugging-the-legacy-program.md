@@ -1,6 +1,6 @@
 The aim is to find bugs in the legacy program and fix them, but keep the original structure of the code. The user should write his/her own tests to find the bugs and fix them.
 
-### Source code:
+### Source code
 
 * [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiLegacyBuggy.java)
 
@@ -8,20 +8,21 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
 * [Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiLegacyTest.java)
 
-### Bugs to find:
+### Bugs to find
 
 1. **Move on not empty tile**
 
     * Example:
 
         <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/move_on_occupied.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/move_on_occupied.png" height="250" /></kbd>
+    
     * Original code:
 
-        Function check() checks if chosen tile is empty and returns _true_ when it isn't. The function should return _false_, because move isn't valid and tiles to flip wouldn't be found.
+        Function *isValid* returns *true* if the tile isn't empty. The function should return _false_ in that case.
 
     * Solution example:
 
-        Function check() checks if chosen tile is empty and returns _false_ when it isn't. 
+        Function *isValid* returns *false* if the tile isn't empty 
 
 1. **Move out of the board**
 
@@ -31,11 +32,11 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function check() doesn't check if the move is within the board bounds before the search of tiles to flip.
+        Function isValid() doesn't check if the move is within the board bounds before the search of tiles to flip.
 
     * Solution example:
 
-        Function check() checks if the move is within the board bounds before the search of tiles to flip.
+        Function isValid() checks if the move is within the board bounds before the search of tiles to flip.
 
 1. **Double flip doesn't work properly**
 
@@ -45,14 +46,14 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function check() looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
+        Function isValid() looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
 
         The function returns *true* after the search in all the directions.
 
         Example for the right direction:
 
         ```java
-        private boolean check(int r, int c, boolean flip) {
+        private boolean isValid(int r, int c, boolean flip) {
           int opposite = -1;
           if (onTurn == 1) opposite = 0;
           else if (onTurn == 0) opposite = 1;
@@ -80,14 +81,14 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Solution example:
     
-        Function check() will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
+        Function isValid() will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
 
         The function will return the value of *valid* after the search in all the directions.
 
         Example for the right direction:
 
         ```java
-        private boolean check(int r, int c, boolean flip) {
+        private boolean isValid(int r, int c, boolean flip) {
           int opposite = -1;
           if (onTurn == 1) opposite = 0;
           else if (onTurn == 0) opposite = 1;
