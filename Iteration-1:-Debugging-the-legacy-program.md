@@ -32,7 +32,7 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function isValid() doesn't check if the move is within the board bounds before the search of tiles to flip.
+        Function isValid() doesn't check if the move is within the board bounds before searching the tiles to flip.
 
     * Solution example:
 
