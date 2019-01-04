@@ -1,6 +1,6 @@
 # Reversi game
 
-## The structure:
+## The structure
 
 The word on the project would be done iteratively. Each iteration would have exercises, which would lead through the work on the project.
 
@@ -11,9 +11,7 @@ The word on the project would be done iteratively. Each iteration would have exe
 **The 3rd iteration:** [Adding a new feature to the (refactorized legacy) program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Adding-a-new-feature-to-the-(refactorized-legacy)-program)
 
 
-## The game rules:
-
-
+## The game rules
 
 ### Basic rules 
 
