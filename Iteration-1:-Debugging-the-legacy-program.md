@@ -32,11 +32,11 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function isValidMove() doesn't check if the move is within the board bounds before searching the tiles to flip.
+        Function *isValidMove* doesn't check if the move is within the board bounds before searching the tiles to flip.
 
     * Solution example:
 
-        Function isValidMove() checks if the move is within the board bounds before the search of tiles to flip.
+        Function *isValidMove* checks if the move is within the board bounds before the search of tiles to flip.
 
 1. **Double flip doesn't work properly**
 
@@ -46,7 +46,7 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function isValidMove() looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
+        Function *isValidMove* looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
 
         The function returns *true* after the search in all the directions.
 
@@ -81,7 +81,7 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Solution example:
     
-        Function isValidMove() will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
+        Function *isValidMove* will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
 
         The function will return the value of *valid* after the search in all the directions.
 
@@ -122,7 +122,7 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Original code:
 
-        Function flipTiles() does not check if tile to be flipped has the same value as the player on turn. So the tile which already has 'O' value can be flipped into 'O' again, when 'O' is on turn. The number of 'O's increases too.
+        Function *flipTiles* does not check if tile to be flipped has the same value as the player on turn. So the tile which already has 'O' value can be flipped into 'O' again, when 'O' is on turn. The number of 'O's increases too.
 
     * Solution example:
 
