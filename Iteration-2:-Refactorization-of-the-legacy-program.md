@@ -1,6 +1,6 @@
-The aim is to refactor the code of the legacy program so the program stays correct. The steps of refactorization are provided in every exercise.
+The aim is to refactor the code of the legacy program so the program remains functional. The steps of refactorization are provided in every exercise.
 
-There are references to the book [Clean Code: A Handbook of Agile Software Craftsmanship Robert C. Martin(2008)](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf) in parentheses.
+There are references to the book [Clean Code: A Handbook of Agile Software Craftsmanship Robert C. Martin](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf) in parentheses.
 
 ### Source code
 
