@@ -1,4 +1,4 @@
-The aim is to find bugs in the legacy program and fix them, but keep the original structure of the code. The user should write own tests to find the bugs and fix them.
+The aim is to find bugs in the legacy program and fix them, but keep the original structure of the code. The user should write his/her own tests to find the bugs and fix them.
 
 ### Source code:
 
