@@ -12,43 +12,34 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
 1. **Move on not empty tile**
 
-    * Example:
+    Function *isValidMove* returns *true* if the move is made on a tile, which isn't empty. The function should return _false_ in that case.
 
-        <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/move_on_occupied.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/move_on_occupied.png" height="250" /></kbd>
+    Example:
+
+    <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/move_on_occupied.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/move_on_occupied.png" height="250" /></kbd>
     
-    * Original code:
-
-        Function *isValidMove* returns *true* if the move was made on a tile which isn't empty. The function should return _false_ in that case.
-
-    * Solution example:
-
-        Function *isValidMove* returns *false* if the tile isn't empty 
+    
 
 1. **Move out of the board**
 
-    * Example:
+    Function *isValidMove* should check if the move is within the board bounds before searching tiles to flip.
 
-        <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/move_out_of_board.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/move_out_of_board.png" height="250" /></kbd>
+    Example:
 
-    * Original code:
+    <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/move_out_of_board.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/move_out_of_board.png" height="250" /></kbd>
 
-        Function *isValidMove* doesn't check if the move is within the board bounds before searching the tiles to flip.
-
-    * Solution example:
-
-        Function *isValidMove* checks if the move is within the board bounds before the search of tiles to flip.
-
+    
 1. **Double flip doesn't work properly**
 
     * Example:
 
-        <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/double_flip_wr_flip.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/double_flip_wr_flip.png" height="500" /></kbd>
+    <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/double_flip_wr_flip.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/double_flip_wr_flip.png" height="500" /></kbd>
 
     * Original code:
 
-        Function *isValidMove* looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if found tiles to flip in one of the directions. 
+        Function *isValidMove* looks for the tiles to be flipped. It searches in 8 directions. It returns *true* if it finds tiles to flip in one of the directions. 
 
-        The function returns *true* after the search in all the directions.
+        The function returns *true* after a successful search in each of the directions.
 
         Example for the right direction:
 
@@ -81,9 +72,9 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
     * Solution example:
     
-        Function *isValidMove* will save a boolean variable *valid*, which would mean that there were found tiles to flip and the flip is valid. The function will set *valid* as true instead of returning *true* after every block of search.
+        Function should search in all 8 directions, instead of stopping when the first correct one was found.
 
-        The function will return the value of *valid* after the search in all the directions.
+        Function *isValidMove* would have a boolean variable *valid*, which would mean that there were found tiles to flip and the flipping is valid. Initially the *valid* variable is set as *false*. The function will set *valid* as true instead of returning *true* after a search in every direction. The function will return the value of *valid* at the end.
 
         Example for the right direction:
 
@@ -116,24 +107,24 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
 1. **Number of tiles isn't correct on double flip**
 
+    When the tile is flipped, the number of 'X's and 'O's is updated.
+
     * Example:
 
         <kbd><img src="https://github.com/s-thora/agile-xp/blob/master/images/double_flip_wr_count.png" data-canonical-src="https://github.com/s-thora/agile-xp/blob/master/images/double_flip_wr_count.png" height="500" /></kbd>
 
     * Original code:
 
-        Function *flipTiles* does not check if tile to be flipped has the same value as the player on turn. So the tile which already has 'O' value can be flipped into 'O' again, when 'O' is on turn. The number of 'O's increases too.
+        Function *flipTiles* does not check if tile to be flipped has the same value as the player on turn.
+
+        So, when 'O' is on turn, the tile which already has 'O' value, can be flipped into 'O' again and the number of 'O' tiles will increase.
 
     * Solution example:
 
-        Check if tile to be flipped has the same value as the player on turn. Break if it has.
+        Check if tile to be flipped has the same value as the player on turn, break otherwise.
 
         ```java
         private void flipTiles(ArrayList<ArrayList<Integer>> toFlip) {
-            // int opposite = -1;
-            // if (onTurn == 1) opposite = 0;
-            // else if (onTurn == 0) opposite = 1; 
-
           for (int i = 0; i < toFlip.size(); i++) {
             ArrayList<Integer> tile = toFlip.get(i);
             int r = tile.get(0);
