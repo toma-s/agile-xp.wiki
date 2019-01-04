@@ -16,14 +16,14 @@ The aim is to add some features to the code.
 
 1. **Conventional board enumeration**
 
-    * The board won't be numerated 0-7 like the indexes of a 2-dimentional grid, but a-h horizontally and 1-8 vertically.
+    * The board won't be numerated 0-7 like the indexes of a 2-dimentional grid, but A-H horizontally and 1-8 vertically.
     * Use Alpha *enum* to represent the values of the grid indexes.
     * *Alpha.A* for 0, *Alpha.B* for 1 ...
 
-    * move() function would get conventional input like (Alpha.A, 8).
+    * *move* function would get conventional input like (Alpha.A, 8).
 
 2. **Show the possible moves**
 
-    * Change function areValidMoves() so it would find tiles, which can be moved on, and rename it to getPossibleMoves().
-    * The funtion areValidMoves() would call the getPossibleMoves() function and return a boolean.
+    * Change function *areValidMoves* so it would find tiles, which can be moved on, and rename it to *getPossibleMoves*.
+    * The funtion *areValidMoves* would call the *getPossibleMoves* function and return a boolean.
     <!---* The possible moves would be printed out on the board.--->
