@@ -2,7 +2,7 @@
 
 ## The structure
 
-The word on the project would be done iteratively. Each iteration would have exercises, which would lead through the work on the project.
+The word on the project would be done in iterations. Each iteration would have exercises, which would lead through the work on the project.
 
 **The 1st iteration:** [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
 
