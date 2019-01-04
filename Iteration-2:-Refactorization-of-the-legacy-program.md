@@ -12,6 +12,8 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 * [Hidden tests for the refactored legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiRefactoredTest.java)
 
+* [Utility enum Player for the refactored legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/Player.java)
+
 ### Exercises
 
 1. **Replace Magic Numbers with Named Constants (G25)**
@@ -20,10 +22,10 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 1. **Constants versus Enums (J3)**
 
-    * Use *Player* *enum* for the players' values, and for no player's value. 
+    * Use *Player* *enum* to represent the players' values.
     * *Player.O* for 'O' and 0; *Player.X* for 'X' and 1; *Player.NONE* for '_' and -1.
-    <!--- * Update the initialization of the game, use *enum*s.--->
-    <!--- * Update the prints of the game state, use *enum*s.--->
+    * Update the initialization of the game, use *enum*s.
+    * Update the prints of the game state, use *enum*s.
 
 1. **Replace the binary operation with more readable code** (??)
 
