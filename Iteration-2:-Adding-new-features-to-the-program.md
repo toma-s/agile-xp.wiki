@@ -2,13 +2,13 @@ The aim is to add some features to the legacy code.
 
 ### Source code:
 
-* [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiLegacy.java)
+* [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFixed.java)
 
-* [Hidden tests for the original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiLegacyTest.java)
+* [Hidden tests for the original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFixedTest.java)
 
-* [Resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/Reversi.java)
+* [Resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFeature.java)
 
-* [Hidden tests for the resulting](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiTest.java)
+* [Hidden tests for the resulting](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFeatureTest.java)
 
 * [Utility enum Player for the original and resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/Player.java)
 
