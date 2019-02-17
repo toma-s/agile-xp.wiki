@@ -2,11 +2,11 @@ The aim is to find bugs in the legacy program and fix them, but keep the origina
 
 ### Source code
 
-* [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiLegacyBuggy.java)
+* [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiBuggy.java)
 
-* [Fixed legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiLegacy.java)
+* [Fixed legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFixed.java)
 
-* [Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiLegacyTest.java)
+* [Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFixedTest.java)
 
 ### Bugs to find
 
