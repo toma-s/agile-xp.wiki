@@ -1,4 +1,4 @@
-The aim is to refactor the code of the legacy program so the program remains functional. The steps of refactorization are provided in every exercise.
+The aim is to refactor the code of the legacy program so the program remains functional. Every exercise corresponds to a step of refactoring.
 
 There are references to the book [Clean Code: A Handbook of Agile Software Craftsmanship Robert C. Martin](https://www.investigatii.md/uploads/resurse/Clean_Code.pdf) in parentheses.
 
@@ -73,9 +73,13 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
     * Create the function *initGame* to fill the map with initial values for number of 'X' and 'O'. Call it from the constructor.
     * Update the getters.
 
-1. **Follow Code Conventions** (?)
+1. **Prefer Exceptions to Returning Error Codes**
 
-    *  Loops which iterate over collections or arrays, can be replaced with the foreach iteration syntax (available in Java 5 and newer)
+    * Raise exceptions, when 
+
+1. **Follow Code Conventions**
+
+    * Loops which iterate over collections or arrays, can be replaced with the foreach iteration syntax (available in Java 5 and newer)
     * It can be used in functions *flipTiles*, *getTilesToFlip*.
 
 1. **Dead Function (F4: Functions)**
