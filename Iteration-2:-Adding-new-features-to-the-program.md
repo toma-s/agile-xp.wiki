@@ -1,4 +1,4 @@
-The aim is to add some features to the code.
+The aim is to add some features to the legacy code.
 
 ### Source code:
 
