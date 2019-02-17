@@ -1,5 +1,7 @@
 The aim is to add some features to the legacy code.
 
+Tests from previous iteration may be used.
+
 ### Source code:
 
 * [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFixed.java)
@@ -19,6 +21,8 @@ The aim is to add some features to the legacy code.
     * The board won't be numerated 0-7 like the indexes of a 2-dimentional grid, but A-H horizontally and 1-8 vertically.
     * Use Alpha *enum* to represent the values of the grid indexes.
     * *Alpha.A* for 0, *Alpha.B* for 1 ...
+    * Use the conventional board enumeration on the printed out playground
+    * Create function *getTile*, which takes row (A-H) and column (1-8) as arguments, to return the tile value
 
     * *move* function would get conventional input like (Alpha.A, 8).
 
