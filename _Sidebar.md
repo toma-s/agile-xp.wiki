@@ -10,7 +10,7 @@
     * Iteration 2
         * [Adding new features to the program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Adding-new-features-to-the-program)
         * [Exercise 1](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Exercise-1)
-        * [Iteration 2: Exercise 2](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Exercise-2)
+        * [Exercise 2](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Exercise-2)
     * Iteration 3
         * [Refactoring of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Refactoring-of-the-legacy-program)
 
