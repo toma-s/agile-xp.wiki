@@ -5,23 +5,22 @@
 **Provided tests**: none.
 
 **Hidden tests**: [Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFixedTest.java)
+
 * output: test message.
 
 
 ***
 
-<!--**Objective**: Find bugs in the legacy program and fix them, but keep the original structure of the code. Write your own tests to find the bugs and fix them.-->
 
-**Objective**: Find bugs in the legacy program, but the source code is not available. Write your own tests to find the bugs.
+**Objective**: Find bugs in the legacy program, but the source code is not available. Write your own tests to find the bugs. The teacher would check if the tests cover all the bugs.
+
 
 ***
 
-**Provided source code**
+
+### Provided source code
 
 ```java
-import java.util.ArrayList;
-import java.util.List;
-
 class ReversiBuggy {
 
     public int[][] playground = new int[8][8];
@@ -78,29 +77,70 @@ class ReversiBuggy {
 
 ***
 
-**Expected answer**
+### Expected answer
 
-Answer should contain several found mistakes. For each mistake there should be provided: method name, inputs, expected and actual output. Mistakes would be written in the form. Option 1: Initial number of the expected mistakes is 3 and it may be increased or decreased by student. Option 2: The number of the expected mistakes is set by the teacher.
+Answer should contain tests, covering the found mistakes.
 
-**Example answer**
+### Example answer
 
-Mistake 1:
+**1st bug**
 
-Method name: isValidMove(int r, int c, boolean flip)
-Inputs: isValidMove(4, 4, true)
-Expected output: false
-Actual output: true
+```java
+    @Test
+    public void testMoveOnNotEmpty() {
+        ReversiFixed game = rev;
+        assertFalse("move on not empty tile (4,4)", game.move(4,4));
 
-Mistake 2:
+        assertEquals("check if didn't change", 0, game.playground[4][4]);
+    }
+```
+**2nd bug**
 
-Method name: isValidMove(int r, int c, boolean flip)
-Inputs: isValidMove(0, 10, true)
-Expected output: false
-Actual output: IndexOutOfBoundsException: 10
+```java
+    @Test
+    public void testMoveOutOfBounds() {
+        ReversiFixed game = rev;
+        assertFalse("move on tile out of bounds (0,8)", game.move(0,8));
 
-Mistake 3:
+        assertFalse("move on tile out of bounds (0,-1)", game.move(0,-1));
+    }
+```
 
-Method name: isValidMove(int r, int c, boolean flip)
-Inputs: isValidMove(2, 3, true); isValidMove(2, 2, true); isValidMove(3, 2, true); isValidMove(2, 4, true); 
-Expected output: false
-Actual output: IndexOutOfBoundsException: 10
+**3rd bug**
+
+```java
+    @Test
+    public void testDoubleFlipDice() {
+        int[][] moves = {{2, 3}, {2, 2}, {3, 2}, {2, 4}};
+        ReversiFixed game = setMoves(moves);
+
+        assertEquals("check if flipped (2,3) correctly",0, game.playground[2][3]);
+        assertEquals("check if flipped (3,4) correctly",0, game.playground[3][4]);
+    }
+```
+
+**4th bug**
+
+```java
+    @Test
+    public void testDoubleFlipCount() {
+        int[][] moves = {{2, 3}, {2, 2}, {3, 2}, {2, 4}};
+        ReversiFixed game = setMoves(moves);
+
+        assertEquals("W left", 5, game.leftW);
+        assertEquals("B left", 3, game.leftB);
+    }
+```
+
+**Utility function**
+```java
+    private ReversiFixed setMoves(int[][] moves) {
+        ReversiFixed game = new ReversiFixed();
+        for (int[] move  : moves) {
+            int r = move[0];
+            int c = move[1];
+            game.move(r, c);
+        }
+        return game;
+    }
+```
