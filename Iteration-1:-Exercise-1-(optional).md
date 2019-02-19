@@ -1,22 +1,13 @@
-**Provided source code**: [Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiBuggy.java)
-
-* only class, class attributes and methods names.
-
-**Provided tests**: none.
-
-**Hidden tests**: none.
-
-
-***
-
-
 **Objective**: Find bugs in the legacy program, but the source code is not available. You should write own tests to find the bugs. The teacher would check if the tests cover all the bugs.
 
 
 ***
-
+### Hidden source code
+[Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiBuggy.java)
 
 ### Provided source code
+
+* only class, class attributes and methods names.
 
 ```java
 class Reversi {
@@ -72,6 +63,9 @@ class Reversi {
 }
 
 ```
+
+### Provided tests
+None.
 
 ***
 
@@ -142,3 +136,8 @@ Unit tests, covering the found mistakes.
         return game;
     }
 ```
+
+***
+
+### Hidden tests
+None.
