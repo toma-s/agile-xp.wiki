@@ -6,7 +6,7 @@
 
 ***
 
-**Objective**: Add a feature to the legacy code: Conventional board enumeration.
+**Objective**: Add a feature to the legacy code: **Conventional board enumeration**. Keep the original structure of the code. You should write own tests so the program would maintain functional and new features would be implemented correctly. The program should pass all your and hidden tests.
 
 Specific user stories you should implement for this exercise:
 
