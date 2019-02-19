@@ -5,8 +5,8 @@
 * [Concept: Sample project](https://github.com/s-thora/agile-xp/wiki/Concept:-Sample-project)
     * Iteration 1
         * [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
-        * [Exercises (option 1)](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Exercises-(option-1))
-        * [Exercises (option 2)](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Exercises-(option-2))
+        * [Exercise 1 (optional)](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Exercise-1-(optional))
+        * [Exercise 2](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Exercise-2)
     * Iteration 2
         * [Adding new features to the program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Adding-new-features-to-the-program)
         * [Exercises](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Exercise)
