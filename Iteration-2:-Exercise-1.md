@@ -21,7 +21,7 @@ Specific user stories you should implement for this exercise:
 [todo]()
 
 ### Provided tests
-None. [Tests]() from previous iteration may be used.
+None. Tests from previous iteration may be used.
 
 
 ***
