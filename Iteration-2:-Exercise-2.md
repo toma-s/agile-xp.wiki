@@ -313,7 +313,7 @@ class ReversiFeatureBoard {
 
 ***
 
-### Expected answer
+### Example answer
 
 ```java
 import java.util.ArrayList;
