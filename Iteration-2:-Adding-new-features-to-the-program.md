@@ -8,9 +8,9 @@ Tests from previous iteration may be used.
 
 * [Hidden tests for the original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFixedTest.java)
 
-* [Resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFeature.java)
+* [Resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFeatureMoves.java)
 
-* [Hidden tests for the resulting](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFeatureTest.java)
+* [Hidden tests for the resulting](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFeatureMovesTest.java)
 
 * [Utility enum Player for the original and resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/Player.java)
 
