@@ -312,7 +312,7 @@ class ReversiFixed {
 
 ***
 
-### Expected answer
+### Example answer
 
 ```java
 import java.util.ArrayList;
