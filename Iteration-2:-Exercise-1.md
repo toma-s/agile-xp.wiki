@@ -312,6 +312,10 @@ class ReversiFixed {
 
 ***
 
+### Expected answer
+
+Feature implementation
+
 ### Example answer
 
 ```java
