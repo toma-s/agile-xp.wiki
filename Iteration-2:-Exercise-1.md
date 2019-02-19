@@ -28,6 +28,9 @@ Specific user stories you should implement for this exercise:
 ### Provided source code
 
 ```java
+import java.util.ArrayList;
+import java.util.List;
+
 class ReversiFixed {
 
     public int[][] playground = new int[8][8];
