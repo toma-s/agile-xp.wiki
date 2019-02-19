@@ -11,10 +11,10 @@ Specific user stories you should implement for this exercise:
 ***
 
 ### Provided source code
-[todo]()
+[Original legacy code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFeatureBoard.java)
 
 ### Provided tests
-None. [Tests]() from previous iteration may be used.
+None. Tests from previous iteration may be used.
 
 
 ***
@@ -25,10 +25,10 @@ Feature implementation, which passes all hidden tests.
 
 ### Example answer
 
-[todo]()
+[Resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFeatureMoves.java)
 
 
 ***
 
 ### Hidden tests
-[todo]().
+[Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFeatureMovesTest.java).
