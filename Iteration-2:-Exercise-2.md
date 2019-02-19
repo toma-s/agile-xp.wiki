@@ -27,6 +27,8 @@ Feature implementation, which passes all hidden tests.
 
 [Resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiFeatureMoves.java)
 
+[Utility enum Player for the original and resulting code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/Player.java)
+
 
 ***
 
