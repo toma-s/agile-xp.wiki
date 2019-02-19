@@ -28,7 +28,7 @@ None. Tests from previous iteration may be used.
 
 ### Expected answer
 
-Feature implementation
+Feature implementation, which passes all hidden tests.
 
 ### Example answer
 
