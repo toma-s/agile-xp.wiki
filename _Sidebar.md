@@ -3,10 +3,13 @@
 ***
 
 * [Concept: Sample project](https://github.com/s-thora/agile-xp/wiki/Concept:-Sample-project)
-    * [Iteration 1: Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
+    * Iteration 1
+        * [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
         * [Exercises](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Exercises)
-    * [Iteration 2: Adding new features to the program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Adding-new-features-to-the-program)
-    * [Iteration 3: Refactoring of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Refactoring-of-the-legacy-program)
+    * Iteration 2
+        * [Adding new features to the program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Adding-new-features-to-the-program)
+    * Iteration 3
+        * [Refactoring of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Refactoring-of-the-legacy-program)
 
 ***
 
