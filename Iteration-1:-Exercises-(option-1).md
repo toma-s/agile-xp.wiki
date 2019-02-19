@@ -4,15 +4,13 @@
 
 **Provided tests**: none.
 
-**Hidden tests**: [Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiFixedTest.java)
-
-* output: test message.
+**Hidden tests**: none.
 
 
 ***
 
 
-**Objective**: Find bugs in the legacy program, but the source code is not available. Write your own tests to find the bugs. The teacher would check if the tests cover all the bugs.
+**Objective**: Find bugs in the legacy program, but the source code is not available. You should write own tests to find the bugs. The teacher would check if the tests cover all the bugs.
 
 
 ***
@@ -21,7 +19,7 @@
 ### Provided source code
 
 ```java
-class ReversiBuggy {
+class Reversi {
 
     public int[][] playground = new int[8][8];
     public int onTurn = 1;
@@ -29,7 +27,7 @@ class ReversiBuggy {
     public int leftW = 2;
     public int leftB = 2;
 
-    ReversiBuggy() {
+    Reversi() {
         initPlayground();
         printPlayground();
         printOnTurn();
@@ -79,7 +77,7 @@ class ReversiBuggy {
 
 ### Expected answer
 
-Answer should contain tests, covering the found mistakes.
+Unit tests, covering the found mistakes.
 
 ### Example answer
 
@@ -88,7 +86,7 @@ Answer should contain tests, covering the found mistakes.
 ```java
     @Test
     public void testMoveOnNotEmpty() {
-        ReversiFixed game = rev;
+        Reversi game = rev;
         assertFalse("move on not empty tile (4,4)", game.move(4,4));
 
         assertEquals("check if didn't change", 0, game.playground[4][4]);
@@ -99,7 +97,7 @@ Answer should contain tests, covering the found mistakes.
 ```java
     @Test
     public void testMoveOutOfBounds() {
-        ReversiFixed game = rev;
+        Reversi game = rev;
         assertFalse("move on tile out of bounds (0,8)", game.move(0,8));
 
         assertFalse("move on tile out of bounds (0,-1)", game.move(0,-1));
@@ -112,7 +110,7 @@ Answer should contain tests, covering the found mistakes.
     @Test
     public void testDoubleFlipDice() {
         int[][] moves = {{2, 3}, {2, 2}, {3, 2}, {2, 4}};
-        ReversiFixed game = setMoves(moves);
+        Reversi game = setMoves(moves);
 
         assertEquals("check if flipped (2,3) correctly",0, game.playground[2][3]);
         assertEquals("check if flipped (3,4) correctly",0, game.playground[3][4]);
@@ -125,7 +123,7 @@ Answer should contain tests, covering the found mistakes.
     @Test
     public void testDoubleFlipCount() {
         int[][] moves = {{2, 3}, {2, 2}, {3, 2}, {2, 4}};
-        ReversiFixed game = setMoves(moves);
+        Reversi game = setMoves(moves);
 
         assertEquals("W left", 5, game.leftW);
         assertEquals("B left", 3, game.leftB);
@@ -134,8 +132,8 @@ Answer should contain tests, covering the found mistakes.
 
 **Utility function**
 ```java
-    private ReversiFixed setMoves(int[][] moves) {
-        ReversiFixed game = new ReversiFixed();
+    private Reversi setMoves(int[][] moves) {
+        Reversi game = new Reversi ();
         for (int[] move  : moves) {
             int r = move[0];
             int c = move[1];
