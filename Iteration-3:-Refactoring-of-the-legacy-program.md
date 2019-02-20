@@ -27,7 +27,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 1. **Constants versus Enums (J3: Java)**
 
     * Use *Player* *enum* to represent the players' values.
-    * *Player.O* for 'O' and 0; *Player.X* for 'X' and 1; *Player.NONE* for '_' and -1.
+    * *Player.W* for 'W' and 0; *Player.B* for 'B' and 1; *Player.NONE* for '_' and -1.
     * Update the initialization of the game, use *enum*s.
     * Update the prints of the game state, use *enum*s.
 
