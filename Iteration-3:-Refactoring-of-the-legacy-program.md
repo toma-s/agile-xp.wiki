@@ -31,7 +31,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
     * Update the initialization of the game, use *enum*s.
     * Update the prints of the game state, use *enum*s.
 
-1. **Replace the bitwise operation with more readable code** (?)
+1. **Replace the bitwise operation with more readable code**
 
     * The following line of code uses a bitwise operation to turn 0 to 1 and 1 to 0, and set as a tile value.
 
