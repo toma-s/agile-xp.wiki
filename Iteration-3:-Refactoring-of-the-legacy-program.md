@@ -41,8 +41,9 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 1. **Class Organization (Ch. 10: Classes)**
 
-    * Make instance variables private (for *playground*, *onTurn*, *winner*, *leftO*, *leftX*).
-    * Use getters to access them from the tests.
+    <!--* Make instance variables private (for *playground*, *onTurn*, *winner*, *leftO*, *leftX*).
+    * Use getters to access them from the tests.-->
+    * Make instance variables protected
 
 1. **Small! Blocks and Indenting (Ch. 3: Functions)**
 
@@ -50,7 +51,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
     * The function *isValidMove* should return false right after the check if the tile is within the board boundaries and if the tile is empty.
     * The function *areValidMoves* should *continue* on a not empty tile.
 
-1. **Duplication (G5: General)**
+1. **No Duplication (G5: General)**
 
     * Create a function *withinPlayground* to do repetitive check if the tile is within the board bounds.
 
@@ -71,7 +72,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
     * Use of map to save the tiles count for 'X' and 'O'.
     * So the size of **flipTiles* function code would be reduced, and increasing/decreasing the values would be easier.
     * Create the function *initGame* to fill the map with initial values for number of 'X' and 'O'. Call it from the constructor.
-    * Update the getters.
+    <!--* Update the getters.-->
 
 1. **Prefer Exceptions to Returning Error Codes**
 
