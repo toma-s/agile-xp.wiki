@@ -1,5 +1,9 @@
 **Objective**: ...
 
+User stories you should implement for this exercise:
+
+**User story**: ...
+
 ***
 
 ### Provided source code
