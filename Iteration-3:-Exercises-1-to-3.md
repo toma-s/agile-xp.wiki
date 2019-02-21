@@ -40,14 +40,14 @@ None. Tests from previous iteration may be used.
 
 ### Expected answer
 
-...
+Refactored the issues in the user stories. Passed the hidden tests.
 
 ### Example answer
 
-...
+[Example answer](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiRefactoredConst.java)
 
 ***
 
 ### Hidden tests
 
-...
+[Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiRefactoredConstTest.java)
