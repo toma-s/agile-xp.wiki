@@ -66,12 +66,13 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
     * Edit function *flipTiles* so it would only flip the tiles, including the update of their count.
     * If *getTilesToFlip* would return an empty array, so there are no tiles to flip. So the move isn't valid. In the other case, it would return an array of tiles, which would be flipped with *flipTiles* function.
     * Update function *getPossibleMoves* so it would call *getTilesToFlip* instead of the *isValidMove* function.
+    * Create the function *initGame* to fill the map with initial values for number of 'X' and 'O'. Call it from the constructor.
 
 1. **Small! (Ch. 3: Functions)**
 
     * Use of map to save the tiles count for 'X' and 'O'.
-    * So the size of **flipTiles* function code would be reduced, and increasing/decreasing the values would be easier.
-    * Create the function *initGame* to fill the map with initial values for number of 'X' and 'O'. Call it from the constructor.
+    * So the size of *flipTiles* function code would be reduced, and increasing/decreasing the values would be easier.
+    * Update the function *initGame*.
     <!--* Update the getters.-->
 
 1. **Prefer Exceptions to Returning Error Codes**
