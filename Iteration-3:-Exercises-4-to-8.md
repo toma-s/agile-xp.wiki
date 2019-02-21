@@ -14,7 +14,7 @@ Sometimes we need to make a variable or utility function protected so that it ca
 
 **No Duplication**. Duplication in the code reduces the quality of the code significantly. It brings additional work, risk and unnecessary complexity. Create functions to extract the duplicate code.
 
-**Do One Thing**.
+**Do One Thing**. ...
 
 ### User stories you should implement for this exercise
 
@@ -25,6 +25,10 @@ Sometimes we need to make a variable or utility function protected so that it ca
 **User story**: Eliminate the duplication.
 
 **User story**: Every function should do one thing.
+
+**User story**: Create function *initGame* to set up the game.
+
+**User story**: Use of map to save the tiles count for 'X' and 'O'.
 
 ***
 
