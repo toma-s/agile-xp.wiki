@@ -77,7 +77,7 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 1. **Prefer Exceptions to Returning Error Codes**
 
-    * Raise exceptions, when 
+    * Raise exceptions on (...)
 
 1. **Follow Code Conventions**
 
