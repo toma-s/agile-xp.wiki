@@ -1,4 +1,6 @@
-**Objective**: Find bugs in the legacy program, but the source code is not available. You should write own tests to find the bugs. The teacher would check if the tests cover all the bugs.
+### Objective
+
+Find bugs in the legacy program, but the source code is not available. You should write own tests to find the bugs. The teacher would check if the tests cover all the bugs.
 
 
 ***
