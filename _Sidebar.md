@@ -13,6 +13,9 @@
         * [Exercise 2](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Exercise-2)
     * Iteration 3
         * [Refactoring of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Refactoring-of-the-legacy-program)
+        * [Exercises 1-3](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Exercises-1-to-3)
+        * [Exercises 4-8](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Exercises-4-to-8)
+        * [Exercises 9-12 (todo)](...)
 
 ***
 
