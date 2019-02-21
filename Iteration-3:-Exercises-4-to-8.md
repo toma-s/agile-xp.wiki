@@ -34,11 +34,11 @@ Sometimes we need to make a variable or utility function protected so that it ca
 
 ### Provided source code
 
-Source code from [previous exercise]()
+Source code from [previous exercise](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Exercises-1-to-3)
 
 ### Example source code
 
-[]()
+[Example source code](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiRefactoredConst.java)
 
 ### Provided tests
 
@@ -48,14 +48,14 @@ None. Tests from previous iteration may be used.
 
 ### Expected answer
 
-...
+Refactored the issues in the user stories. Passed the hidden tests.
 
 ### Example answer
 
-[]()
+[Example answer](https://github.com/s-thora/agile-xp/blob/master/sample%20project/src/ReversiRefactoredProtected.java)
 
 ***
 
 ### Hidden tests
 
-[]()
+[Hidden tests](https://github.com/s-thora/agile-xp/blob/master/sample%20project/test/ReversiRefactoredProtectedTest.java)
