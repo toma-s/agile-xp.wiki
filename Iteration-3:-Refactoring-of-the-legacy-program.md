@@ -20,9 +20,9 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
     * Replace size of the board (8) with private constant *SIZE*.
     * When iterating the board rows and columns, two options are used:
-    ```for (int i = 0; i <= 7; i++) {}```
+    ```for (int i = 0; i <= 7; i++)```
     and
-    ```for (int i = 0; i < 8; i++) {}```. So the replacement should be done thoughtfully.
+    ```for (int i = 0; i < 8; i++)```. So the replacement should be done thoughtfully.
 
 1. **Constants versus Enums (J3: Java)**
 
