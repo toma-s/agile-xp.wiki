@@ -8,8 +8,6 @@ This exercise focuses on the structure of the code.
 
 Sometimes we need to make a variable or utility function protected so that it can be accessed by a test. If a test in the same package needs to call a function or access a variable, make it protected.
 
-(??? protected or getters?)
-
 **Small! Blocks and Indenting**. Functions should be small, so it fits easily on a screen without scrolling. To reduce the width of the function, return early, so the indent level won't be great, and code would be more readable. Next steps would reduce the length of the function.
 
 **No Duplication**. Duplication in the code reduces the quality of the code significantly. It brings additional work, risk and unnecessary complexity. Create functions to extract the duplicate code.
