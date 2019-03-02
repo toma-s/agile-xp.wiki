@@ -77,17 +77,14 @@ There are references to the book [Clean Code: A Handbook of Agile Software Craft
 
 1. **Prefer Exceptions to Returning Error Codes**
 
-    * Raise exceptions on (...)
-
-1. **Follow Code Conventions**
+    * Raise exceptions on (...) <!--1. **Follow Code Conventions**
 
     * Loops which iterate over collections or arrays, can be replaced with the foreach iteration syntax (available in Java 5 and newer)
-    * It can be used in functions *flipTiles*, *getTilesToFlip*.
-
+    * It can be used in functions *flipTiles*, *getTilesToFlip*.-->
 1. **Dead Function (F4: Functions)**
 
     * Remove the functions, which are never called.
-    * Such a functions: *isValidMove*.
+    * Such a function: *isValidMove*.
 
 1. **Dead Code (G9: General)**
 
