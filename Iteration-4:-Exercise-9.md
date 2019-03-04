@@ -24,6 +24,27 @@ This exercise focuses on handling exceptions. Errors handling not only makes cod
 
 **User story:** Give feedback to the user, when an error occurs
 
+***
+
+There are different ways how and which Java exception should be thrown or handled. There are different approaches on it, but the most important and common will be introduced.
+
+Create two custom exceptions: 
+
+* *IncorrectGameConfigFileException* to handle errors when reading game configuration file;
+* *NotPermittedMoveException* to handle errors on user input.
+
+1. In the legacy code, when an error occurs, the message is printed out to console right where it was occurred. Errors should be thrown instead and handled on higher level, where , with the use of *try/catch/finally* block.
+
+1. main: try/catch ...
+
+1. run: Excepton...
+
+1. readGameConfig: empty catch...
+
+1. print -> handle...
+
+1. execute : missing catch...
+
 
 ***
 
