@@ -1,15 +1,22 @@
 # Reversi game
 
-## The structure
+## Course overview
 
-The work on the project would be done in iterations. Each iteration would have exercises, which would lead through the work on the project.
+**Title**: Reversi
 
-**The 1st iteration:** [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
+**Description**: Build an interactive Reversi game, based on a legacy program. 
 
-**The 2nd iteration:** [Refactorization of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Refactorization-of-the-legacy-program)
+The work on the project would be done in three lessons, which represent iterations of the work on the program. Each lesson would have exercises, which would lead through the work on the project.
 
-**The 3rd iteration:** [Adding a new feature to the (refactorized legacy) program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Adding-new-features-to-the-program)
+<!--***
 
+**The 1st lesson:** [Debugging the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-1:-Debugging-the-legacy-program)
+
+**The 2nd lesson:** [Refactorization of the legacy program](https://github.com/s-thora/agile-xp/wiki/Iteration-2:-Refactorization-of-the-legacy-program)
+
+**The 3rd lesson:** [Adding a new feature to the (refactorized legacy) program](https://github.com/s-thora/agile-xp/wiki/Iteration-3:-Adding-new-features-to-the-program)-->
+
+***
 
 ## The game rules
 
